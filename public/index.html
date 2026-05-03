@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CRM System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Client Lead Management System</h2>
+
+<div class="form-container">
+    <input id="name" placeholder="Name">
+    <input id="phone" placeholder="Phone">
+    <input id="email" placeholder="Email">
+
+    <select id="status">
+        <option>New</option>
+        <option>Contacted</option>
+        <option>Converted</option>
+    </select>
+
+    <button onclick="addLead()">Add Lead</button>
+</div>
+
+<h3 style="text-align:center;">Leads</h3>
+<div id="leadList"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
